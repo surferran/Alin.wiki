@@ -14,7 +14,7 @@ the suggested solution is :  \n
 4. use the recorded sensor data to encourage the patient to perform more..
 
 the current hardware to be used:
-esp32
+esp32 (https://www.geekstips.com/esp32-review-idf-programming-tutorial/, https://makeradvisor.com/esp32-vs-esp8266/, http://esp32.net/)
 esp8266 nodeecu (possible tutorial: https://www.youtube.com/watch?v=p06NNRq5NTU)
 wood material and industrials wheels
 
