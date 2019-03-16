@@ -7,18 +7,18 @@ https://www.perthes.org.uk/what-is-perthes-disease/ )
 the addressed treatment is by physiotherapy special exercises.
 ( exampled here https://www.youtube.com/watch?v=eqyOTu4-Sks) 
 
-the suggested solution is :
-1. mechanical base for the leg, on wheels, to make rounded movement.
+the suggested solution is :  \n
+1. mechanical base for the leg, on wheels, to make rounded movement.  \n
 2. track wheels location by encoder sensor. and record the performance.
 3. add elec. motor to enable cooperative movement to help the patinate.
 4. use the recorded sensor data to encourage the patient to perform more..
 
 the current hardware to be used:
 esp32
-esp8266 nodeecu 
+esp8266 nodeecu (possible tutorial: https://www.youtube.com/watch?v=p06NNRq5NTU)
 wood material and industrials wheels
 
-current active team members:
+current active team members: \n
 asaf - mechanical system
 elad - mechanical system
 yaron - software & electric hardware
